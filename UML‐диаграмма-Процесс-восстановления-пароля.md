@@ -11,31 +11,31 @@ participant "password-change" as pc
 participant "email-sender" as es
 participant Database as db
 
-    u ->> f : изменить пароль, \nemail
-    f ->> g : изменить пароль, \nemail
-    g ->> es : изменить пароль, \nemail
+    user ->> frontend : изменить пароль, \nemail
+    frontend ->> Gateway : изменить пароль, \nemail
+    Gateway ->> email-sender : изменить пароль, \nemail
 
-    es ->> db : проверить наличие email
-    db ->> es : ответ
+    email-sender ->> Database : проверить наличие email
+    Database ->> email-sender : ответ
 
 alt #LavenderBlush email Не найден
-    esg -->> g : email НЕ найден
-    g -->> gf : email НЕ найден
-    f -->> fu : email НЕ найден
+    email-sender -->> Gateway : email НЕ найден
+    Gateway -->> frontend : email НЕ найден
+    frontend -->> user : email НЕ найден
 else #LightCyan email Найден
-    es ->> es : сгенерировать ссылку
-    es ->> es : отправить ссылку
-    es -->> g : ссылка для сброса \nотправлена на email
-    g -->> f : ссылка для сброса \nотправлена на email
-    f -->> u : ссылка для сброса \nотправлена на email
-    u ->> f : новый пароль
-    f ->> g : новый пароль
-    g ->> pc : новый пароль
-    pc ->> db : сохранить пароль
+    email-sender ->> email-sender : сгенерировать ссылку
+    email-sender ->> email-sender : отправить ссылку
+    email-sender -->> Gateway : ссылка для сброса \nотправлена на email
+    Gateway -->> frontend : ссылка для сброса \nотправлена на email
+    frontend -->> user : ссылка для сброса \nотправлена на email
+    user ->> frontend : новый пароль
+    frontend ->> Gateway : новый пароль
+    Gateway ->> password-change : новый пароль
+    password-change ->> Database : сохранить пароль
 
-    db -->> pc : пароль сохранен
-    pc -->> g : пароль сохранен
-    g -->> f : пароль сохранен
-    f -->> u : пароль сохранен
+    Database -->> password-change : пароль сохранен
+    password-change -->> Gateway : пароль сохранен
+    Gateway -->> frontend : пароль сохранен
+    frontend -->> user : пароль сохранен
 end
 ```
