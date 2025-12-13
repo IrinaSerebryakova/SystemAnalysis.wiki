@@ -1,9 +1,6 @@
 ```mermaid
 sequenceDiagram
-@startuml
-
 title Процесс восстановления пароля
-
 autonumber
 
 actor user as u
@@ -43,7 +40,4 @@ else #LightCyan email Найден
     u <-- f -- : пароль сохранен
 end
 
-
-
-@enduml
 ```
