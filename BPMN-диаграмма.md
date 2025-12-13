@@ -1,0 +1,4 @@
+
+<img width="10485" height="4995" alt="BPMN1_with_overlays (1)" src="https://github.com/user-attachments/assets/1ff6059e-6b73-471f-837a-1e7c2fc8b40f" />
+
+[Ссылка на stormbpmn](https://stormbpmn.com/app/diagram/44883d7e-e848-45a4-99f6-c4292bc50670?overlays=eyJ2aXNpYmxlIjp7ImFzc2lnbmVlcyI6dHJ1ZSwiY29tbWVudHMiOnRydWUsImRlc2NyaXB0aW9uIjp0cnVlLCJkb2N1bWVudHMiOnRydWUsImR1cmF0aW9uIjp0cnVlLCJpbmNvbWluZ0xpbmtzIjp0cnVlLCJsaW5rcyI6dHJ1ZSwicG9zaXRpb25zIjp0cnVlLCJzeXN0ZW1zIjp0cnVlLCJjdXN0b20iOnRydWUsImlzVXNlclNldHRpbmdzIjp0cnVlLCJjb2xsYXBzZSI6eyJzeXN0ZW1zIjp0cnVlLCJkb2N1bWVudHMiOnRydWUsImN1c3RvbSI6dHJ1ZX19LCJjb2xsYXBzIjp7InN5c3RlbXMiOnRydWUsImRvY3VtZW50cyI6dHJ1ZSwiY3VzdG9tIjp0cnVlfX0%3D)
