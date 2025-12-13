@@ -15,12 +15,12 @@ box Система #FFFFF0
 end
 
 
-u ->> f : изменить пароль, \nemail
-f ->> g : изменить пароль, \nemail
-g ->> es : изменить пароль, \nemail
+    u ->> f : изменить пароль, \nemail
+    f ->> g : изменить пароль, \nemail
+    g ->> es : изменить пароль, \nemail
 
-es ->> db : проверить наличие email
-es <<-- db : ответ
+    es ->> db : проверить наличие email
+    es <<-- db : ответ
 
 alt #LavenderBlush email Не найден
     g <<-- es : email НЕ найден
@@ -41,5 +41,4 @@ else #LightCyan email Найден
     f <<-- g : пароль сохранен
     u <<-- f : пароль сохранен
 end
-
 ```
