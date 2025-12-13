@@ -7,14 +7,6 @@ actor user as u
 
 participant frontend as f
 
-box Система
-    participant Gateway as g
-    participant "password-change" as pc
-    participant "email-sender" as es
-    participant Database as db
-end
-
-
     u ->> f : изменить пароль, \nemail
     f ->> g : изменить пароль, \nemail
     g ->> es : изменить пароль, \nemail
