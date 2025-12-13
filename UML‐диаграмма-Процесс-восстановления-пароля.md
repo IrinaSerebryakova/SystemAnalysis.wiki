@@ -11,7 +11,7 @@ participant Gateway as g
 participant "password-change" as pc
 participant "email-sender" as es
 participant Database as db
-end box
+end
 
     u ->> f : изменить пароль, \nemail
     f ->> g : изменить пароль, \nemail
