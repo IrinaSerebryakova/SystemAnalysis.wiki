@@ -3,7 +3,8 @@ sequenceDiagram
 title Процесс восстановления пароля
 autonumber
 
-    user ->> frontend : изменить пароль, \nemail
+    user ->> frontend : изменить пароль, 
+email
     frontend ->> Gateway : изменить пароль, \nemail
     Gateway ->> email-sender : изменить пароль, \nemail
 
