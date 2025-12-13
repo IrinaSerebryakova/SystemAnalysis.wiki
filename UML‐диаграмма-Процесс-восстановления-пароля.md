@@ -4,8 +4,8 @@ title Процесс восстановления пароля
 autonumber
 
     user ->> frontend : изменить пароль (email)
-    frontend ->> Gateway : изменить пароль, (email)
-    Gateway ->> email-sender : изменить пароль, (email)
+    frontend ->> Gateway : изменить пароль (email)
+    Gateway ->> email-sender : изменить пароль (email)
 
     email-sender ->> Database : проверить наличие email
     Database ->> email-sender : ответ
