@@ -17,7 +17,9 @@ participant "email-sender" as es
 
 participant Database as db
 
+
 end
+
 
 u -> f ++ : изменить пароль, \nemail
 f -> g ++ : изменить пароль, \nemail
