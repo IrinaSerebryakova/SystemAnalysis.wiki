@@ -1,4 +1,4 @@
-@startuml
+mermaid @startuml
 
 title Процесс восстановления пароля
 
