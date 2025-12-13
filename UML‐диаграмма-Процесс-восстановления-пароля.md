@@ -3,14 +3,6 @@ sequenceDiagram
 title Процесс восстановления пароля
 autonumber
 
-actor user as u
-participant frontend as f
-
-participant Gateway as g
-participant "password-change" as pc
-participant "email-sender" as es
-participant Database as db
-
     user ->> frontend : изменить пароль, \nemail
     frontend ->> Gateway : изменить пароль, \nemail
     Gateway ->> email-sender : изменить пароль, \nemail
