@@ -4,8 +4,14 @@ title Процесс восстановления пароля
 autonumber
 
 actor user as u
-
 participant frontend as f
+
+box Система #Ivory
+participant Gateway as g
+participant "password-change" as pc
+participant "email-sender" as es
+database Database as db
+end box
 
     u ->> f : изменить пароль, \nemail
     f ->> g : изменить пароль, \nemail
