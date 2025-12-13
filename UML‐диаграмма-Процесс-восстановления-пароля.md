@@ -4,8 +4,8 @@ title Процесс восстановления пароля
 autonumber
 
     user ->> frontend : изменить пароль (email)
-    frontend ->> Gateway : изменить пароль, \nemail
-    Gateway ->> email-sender : изменить пароль, \nemail
+    frontend ->> Gateway : изменить пароль, (email)
+    Gateway ->> email-sender : изменить пароль, (email)
 
     email-sender ->> Database : проверить наличие email
     Database ->> email-sender : ответ
@@ -17,9 +17,9 @@ alt #LavenderBlush email Не найден
 else #LightCyan email Найден
     email-sender ->> email-sender : сгенерировать ссылку
     email-sender ->> email-sender : отправить ссылку
-    email-sender -->> Gateway : ссылка для сброса \nотправлена на email
-    Gateway -->> frontend : ссылка для сброса \nотправлена на email
-    frontend -->> user : ссылка для сброса \nотправлена на email
+    email-sender -->> Gateway : ссылка для сброса отправлена на email
+    Gateway -->> frontend : ссылка для сброса отправлена на email
+    frontend -->> user : ссылка для сброса отправлена на email
     user ->> frontend : новый пароль
     frontend ->> Gateway : новый пароль
     Gateway ->> password-change : новый пароль
