@@ -15,7 +15,7 @@ participant "password-change" as pc
 
 participant "email-sender" as es
 
-database Database as db
+participant Database as db
 
 end
 
