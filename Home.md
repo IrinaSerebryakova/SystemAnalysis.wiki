@@ -4,6 +4,6 @@
 
 [UML-диаграмма (изображение)](https://github.com/IrinaSerebryakova/SystemAnalysis/wiki/UML%E2%80%90%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0)
 
-[Диаграмма в mermaid-нотации](https://github.com/IrinaSerebryakova/SystemAnalysis/wiki/UML%E2%80%90%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-(mermaid))
+[UML-lиаграмма в mermaid-нотации](https://github.com/IrinaSerebryakova/SystemAnalysis/wiki/UML%E2%80%90%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-(mermaid))
 
 [Макеты в Figma](https://github.com/IrinaSerebryakova/SystemAnalysis/wiki/Figma-projects)
