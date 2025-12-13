@@ -6,11 +6,11 @@ autonumber
 actor user as u
 participant frontend as f
 
-box Система #Ivory
+box Система
 participant Gateway as g
 participant "password-change" as pc
 participant "email-sender" as es
-database Database as db
+participant Database as db
 end box
 
     u ->> f : изменить пароль, \nemail
