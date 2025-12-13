@@ -1,4 +1,4 @@
-### По указанным ссылкам вы можете посмотреть мои работы в Figma:
+****По указанным ссылкам вы можете посмотреть мои работы в Figma:**
 
 [Scooter Rental App Prototype (дизайн приложения для смарт-часов)](https://www.figma.com/design/RBELJfKSIKKkAWE8Lyoz92/Scooter-Rental-App-Prototype?m=dev&t=USH0cKeosyOwFE8n-1)
 
