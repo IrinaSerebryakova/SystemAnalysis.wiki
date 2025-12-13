@@ -1,4 +1,6 @@
-mermaid @startuml
+```mermaid
+sequenceDiagram
+@startuml
 
 title Процесс восстановления пароля
 
@@ -44,3 +46,4 @@ end
 
 
 @enduml
+```
